@@ -1,0 +1,30 @@
+{
+  "item.memory_from_calamity.silver_ingot": "银锭",
+  "item.memory_from_calamity.raw_silver": "粗银",
+  "item.memory_from_calamity.material.core_gem": "核心宝石",
+
+  "tooltip.memory_from_calamity.hold_shift": "按住 Shift 查看详情",
+  "tooltip.memory_from_calamity.core_gem.1": "*免疫中毒并附加中毒效果且对中毒的敌人伤害增加50%",
+  "tooltip.memory_from_calamity.core_gem.2": "*按下 %1$s 进行短程冲刺",
+  "tooltip.memory_from_calamity.core_gem.3": "*左键发射三支箭矢",
+  "tooltip.memory_from_calamity.core_gem.4": "一块凝聚万物的宝石，闪耀着璀璨的光芒",
+  "tooltip.memory_from_calamity.core_gem.5": "*大幅加快肾上腺素充能速度",
+
+  "item.memory_from_calamity.leg_hero": "传说英雄",
+
+  "effect.memory_from_calamity.leg_hero": "传说英雄",
+  "effect.memory_from_calamity.adrenaline": "肾上腺素",
+  "effect.memory_from_calamity.rage": "怒气",
+  "tooltip.memory_from_calamity.leg_hero.1": "剑状的三明治，吃下后可以增加攻击力",
+  "tooltip.memory_from_calamity.leg_hero.2": "传说英雄",
+
+  "block.memory_from_calamity.silver_ore": "银矿石",
+
+  "itemGroup.memory_from_calamity_tab": "MemoryCraft物品",
+  "itemGroup.material": "MemoryCraft材料",
+
+  "key.categories.memory_from_calamity": "MemoryCraft",
+  "key.memory_from_calamity.dash": "冲刺",
+  "key.memory_from_calamity.adrenaline": "释放肾上腺素",
+  "key.memory_from_calamity.rage": "释放怒气"
+}

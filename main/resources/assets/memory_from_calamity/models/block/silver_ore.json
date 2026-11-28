@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "memory_from_calamity:block/silver_ore"
+  }
+}

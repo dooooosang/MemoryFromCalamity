@@ -1,0 +1,30 @@
+{
+  "item.memory_from_calamity.silver_ingot": "Silver Ingot",
+  "item.memory_from_calamity.raw_silver": "Raw Silver",
+  "item.memory_from_calamity.material.core_gem": "Core Gem",
+
+  "tooltip.memory_from_calamity.hold_shift": "Hold Shift for details",
+  "tooltip.memory_from_calamity.core_gem.1": "*Immune to poison, applies poison on hit, deals +50% damage to poisoned enemies",
+  "tooltip.memory_from_calamity.core_gem.2": "*Press %1$s to perform a short dash",
+  "tooltip.memory_from_calamity.core_gem.3": "*Left-click to fire three arrows",
+  "tooltip.memory_from_calamity.core_gem.4": "A gem that condenses all things, shining with brilliant light",
+  "tooltip.memory_from_calamity.core_gem.5": "*Greatly speeds up Adrenaline charging",
+
+  "item.memory_from_calamity.leg_hero": "Legendary Hero",
+
+  "effect.memory_from_calamity.leg_hero": "Legendary Hero",
+  "effect.memory_from_calamity.adrenaline": "Adrenaline",
+  "effect.memory_from_calamity.rage": "Rage",
+  "tooltip.memory_from_calamity.leg_hero.1": "A sword-shaped sandwich that increases attack damage when eaten",
+  "tooltip.memory_from_calamity.leg_hero.2": "Legendary Hero",
+
+  "block.memory_from_calamity.silver_ore": "Silver Ore",
+
+  "itemGroup.memory_from_calamity_tab": "MemoryCraft Items",
+  "itemGroup.material": "MemoryCraft Materials",
+
+  "key.categories.memory_from_calamity": "MemoryCraft",
+  "key.memory_from_calamity.dash": "Dash",
+  "key.memory_from_calamity.adrenaline": "Release Adrenaline",
+  "key.memory_from_calamity.rage": "Release Rage"
+}

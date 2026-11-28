@@ -1,0 +1,38 @@
+{
+  "adrenaline.full": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:adrenaline_full", "stream": false }
+    ]
+  },
+  "adrenaline.activate": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:adrenaline_activate", "stream": false }
+    ]
+  },
+  "adrenaline.loss": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:adrenaline_loss", "stream": false }
+    ]
+  },
+  "rage.full": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:rage_full", "stream": false }
+    ]
+  },
+  "rage.activate": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:rage_activate", "stream": false }
+    ]
+  },
+  "rage.end": {
+    "category": "player",
+    "sounds": [
+      { "name": "memory_from_calamity:rage_end", "stream": false }
+    ]
+  }
+}
